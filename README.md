@@ -45,3 +45,7 @@ AI 视频场景先用真实成片验证，再对外宣称、上架或演示。
 ## License
 
 AGPL-3.0
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=scene-wall-validation).
